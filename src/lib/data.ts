@@ -1,0 +1,143 @@
+import type { MenuItem, Review, GalleryImage } from '@/types';
+
+export const menuItems: MenuItem[] = [
+  {
+    id: 'avo-smash',
+    name: 'Avo Smash',
+    price: 16.00,
+    description: 'Avocado, poached egg, mixed grains, feta, toasted whole wheat.',
+    category: 'Toasts',
+    imageId: 'avo-smash',
+    dietary: ['V'],
+  },
+  {
+    id: 'banana-french-toast',
+    name: 'Banana French Toast',
+    price: 15.00,
+    description: 'Whole wheat bread, caramelized banana, seasonal fruits, coconut flakes, roasted almond.',
+    category: 'Brunch Favorites',
+    imageId: 'banana-french-toast',
+    featured: true,
+    dietary: ['V'],
+  },
+  {
+    id: 'big-boy-brekkie',
+    name: 'Big Boy Brekkie',
+    price: 16.00,
+    description: 'Crispy smoked bacon, mozzarella, 2 eggs on whole wheat toast.',
+    category: 'Brunch Favorites',
+    imageId: 'big-boy-brekkie',
+  },
+  {
+    id: 'cheesy-sassy',
+    name: 'Cheesy Sassy',
+    price: 15.00,
+    description: 'Grilled toast with mozzarella, fried egg, cherry tomatoes, salsa.',
+    category: 'Toasts',
+    imageId: 'cheesy-sassy',
+    dietary: ['V'],
+  },
+  {
+    id: 'banana-toast',
+    name: 'Banana Toast',
+    price: 15.00,
+    description: 'Whole wheat toast with peanut butter, banana, grapes, seasonal fruits, almond.',
+    category: 'Toasts',
+    imageId: 'banana-toast',
+    dietary: ['V', 'VG'],
+  },
+  {
+    id: 'caesar-salad',
+    name: 'Caesar Salad',
+    price: 14.00,
+    description: 'Classic Caesar salad with chicken and avocado.',
+    category: 'Salads & Bowls',
+    imageId: 'caesar-salad',
+  },
+  {
+    id: 'salmon-scramble',
+    name: 'Salmon Scramble',
+    price: 17.00,
+    description: 'Fluffy scrambled eggs with smoked salmon and chives.',
+    category: 'Brunch Favorites',
+    imageId: 'salmon-scramble',
+    featured: true,
+  },
+  {
+    id: 'shakshouka',
+    name: 'Shakshouka',
+    price: 16.50,
+    description: 'Eggs poached in a spicy tomato sauce, with herbs and feta.',
+    category: 'Brunch Favorites',
+    imageId: 'shakshouka',
+    dietary: ['V', 'GF'],
+  },
+  {
+    id: 'mini-pancakes',
+    name: 'Mini Pancakes',
+    price: 13.00,
+    description: 'A bowl of delicious mini pancakes, served with berries and syrup.',
+    category: 'Brunch Favorites',
+    imageId: 'mini-pancakes',
+    dietary: ['V'],
+  },
+  {
+    id: 'berry-smoothie',
+    name: 'Berry Smoothie',
+    price: 9.00,
+    description: 'A refreshing blend of mixed berries, yogurt, and a touch of honey.',
+    category: 'Drinks',
+    imageId: 'berry-smoothie',
+    dietary: ['V', 'GF'],
+  },
+  {
+    id: 'coffee-juice',
+    name: 'Coffee & Juices',
+    price: 5.00,
+    description: 'Freshly brewed coffee, espresso drinks, and cold-pressed juices.',
+    category: 'Drinks',
+    imageId: 'coffee-and-juice',
+  },
+];
+
+export const reviews: Review[] = [
+  {
+    name: 'Alex D.',
+    rating: 5,
+    text: 'Best shakshouka in SLC! The flavors are incredible and the vibe is so cool. Will be back!',
+  },
+  {
+    name: 'Samantha P.',
+    rating: 5,
+    text: 'Amazing salmon scramble and the staff is so friendly! The coffee is top-notch too.',
+  },
+  {
+    name: 'Michael B.',
+    rating: 4,
+    text: "Love their gluten-free options - finally a brunch spot that caters to everyone. It gets busy, so be prepared to wait.",
+  },
+  {
+    name: 'Jessica R.',
+    rating: 5,
+    text: 'The Banana French Toast is a work of art and tastes even better than it looks. A must-try!',
+  },
+  {
+    name: 'David L.',
+    rating: 5,
+    text: "A fantastic addition to the SLC brunch scene. Great food, great service. The 'Big Boy Brekkie' is my go-to.",
+  },
+];
+
+
+export const galleryImages: GalleryImage[] = [
+  { id: 'brunch-spread', category: 'Food' },
+  { id: 'banana-french-toast', category: 'Food' },
+  { id: 'berry-smoothie', category: 'Drinks' },
+  { id: 'restaurant-interior', category: 'Ambiance' },
+  { id: 'avo-smash', category: 'Food' },
+  { id: 'shakshouka', category: 'Food' },
+  { id: 'gallery-1', category: 'Drinks' },
+  { id: 'gallery-3', category: 'Food' },
+  { id: 'gallery-5', category: 'Ambiance' },
+  { id: 'gallery-6', category: 'Food' },
+];

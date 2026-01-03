@@ -1,3 +1,118 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "berry-smoothie",
+      "description": "A pink berry smoothie in a tall glass, topped with fresh strawberries, blueberries, and mint.",
+      "imageUrl": "https://images.unsplash.com/photo-1508869901315-49c557f3969d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZXJyeSUyMHNtb290aGllfGVufDB8fHx8MTc2NzQ1ODMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "berry smoothie"
+    },
+    {
+      "id": "brunch-spread",
+      "description": "Overhead shot of 4-5 beautiful brunch plates.",
+      "imageUrl": "https://images.unsplash.com/photo-1607678819770-ddf5302ea7a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxicnVuY2glMjBzcHJlYWR8ZW58MHx8fHwxNzY3NDU4MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brunch spread"
+    },
+    {
+      "id": "banana-french-toast",
+      "description": "Artistic plating of banana french toast on a turquoise plate.",
+      "imageUrl": "https://images.unsplash.com/photo-1588484588657-0bbbee05132f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmcmVuY2glMjB0b2FzdHxlbnwwfHx8fDE3Njc0NTgzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "french toast"
+    },
+    {
+      "id": "restaurant-interior",
+      "description": "Exterior/interior shot through large windows at dusk, showing warm lighting and modern industrial design.",
+      "imageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY3NDU4MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "avo-smash",
+      "description": "Avocado smash on toast with a poached egg.",
+      "imageUrl": "https://images.unsplash.com/photo-1623691752472-a6d33855e5de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhdm9jYWRvJTIwdG9hc3R8ZW58MHx8fHwxNzY3NDM3MTk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "avocado toast"
+    },
+    {
+      "id": "big-boy-brekkie",
+      "description": "A hearty breakfast with bacon, eggs, and toast.",
+      "imageUrl": "https://images.unsplash.com/photo-1712746785233-590cd63d6941?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmdWxsJTIwYnJlYWtmYXN0fGVufDB8fHx8MTc2NzQ1ODMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "full breakfast"
+    },
+    {
+      "id": "cheesy-sassy",
+      "description": "Grilled cheese toast with a fried egg.",
+      "imageUrl": "https://images.unsplash.com/photo-1659954868251-2396e28529b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncmlsbGVkJTIwY2hlZXNlJTIwZWdnfGVufDB8fHx8MTc2NzQ1ODMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grilled cheese egg"
+    },
+    {
+      "id": "banana-toast",
+      "description": "Toast with peanut butter, banana, and fruits.",
+      "imageUrl": "https://images.unsplash.com/photo-1614287797851-836426ce592b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmcnVpdCUyMHRvYXN0fGVufDB8fHx8MTc2NzQ1ODMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fruit toast"
+    },
+    {
+      "id": "caesar-salad",
+      "description": "Caesar salad with chicken.",
+      "imageUrl": "https://images.unsplash.com/photo-1669283714145-f97867f6c238?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYWVzYXIlMjBzYWxhZHxlbnwwfHx8fDE3NjczNDM4NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "caesar salad"
+    },
+    {
+      "id": "salmon-scramble",
+      "description": "Scrambled eggs with salmon.",
+      "imageUrl": "https://images.unsplash.com/photo-1763062550082-2c9f94096abb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzYWxtb24lMjBzY3JhbWJsZXxlbnwwfHx8fDE3Njc0NTgzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salmon scramble"
+    },
+    {
+      "id": "shakshouka",
+      "description": "A pan of shakshouka.",
+      "imageUrl": "https://images.unsplash.com/photo-1697546307745-c05002aa1c1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaGFrc2hvdWthfGVufDB8fHx8MTc2NzQ1ODMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shakshouka"
+    },
+    {
+      "id": "mini-pancakes",
+      "description": "A bowl of mini pancakes with berries.",
+      "imageUrl": "https://images.unsplash.com/photo-1679932760096-29e0e293c6ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtaW5pJTIwcGFuY2FrZXN8ZW58MHx8fHwxNzY3NDU4MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mini pancakes"
+    },
+    {
+      "id": "coffee-and-juice",
+      "description": "A coffee and a fresh juice.",
+      "imageUrl": "https://images.unsplash.com/photo-1558535011-10beca29c7e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBqdWljZXxlbnwwfHx8fDE3Njc0NTgzMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee juice"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A cup of coffee with latte art.",
+      "imageUrl": "https://images.unsplash.com/photo-1681838853984-697bbb001257?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsYXR0ZSUyMGFydHxlbnwwfHx8fDE3NjczNjc1NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "latte art"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A delicious looking pastry.",
+      "imageUrl": "https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXN0cnl8ZW58MHx8fHwxNzY3NDU4MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pastry"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A colorful fruit bowl.",
+      "imageUrl": "https://images.unsplash.com/photo-1600850055823-46bb9665fa2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZnJ1aXQlMjBib3dsfGVufDB8fHx8MTc2NzM4NjA2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fruit bowl"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A fresh juice.",
+      "imageUrl": "https://images.unsplash.com/photo-1497534446932-c925b458314e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMGp1aWNlfGVufDB8fHx8MTc2NzQ1ODMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh juice"
+    },
+    {
+      "id": "gallery-5",
+      "description": "People enjoying brunch at the cafe.",
+      "imageUrl": "https://images.unsplash.com/photo-1664135974281-cc4890bd469a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYWZlJTIwYW1iaWFuY2V8ZW58MHx8fHwxNzY3NDU4MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe ambiance"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A close-up of a savory dish.",
+      "imageUrl": "https://images.unsplash.com/photo-1594520767276-9d06fc8e7c40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzYXZvcnklMjBicnVuY2h8ZW58MHx8fHwxNzY3NDU4MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "savory brunch"
+    }
+  ]
 }
