@@ -37,6 +37,7 @@ import { useCart } from '@/hooks/use-cart';
 const HeroSection = () => {
   const heroImage = PlaceHolderImages.find(p => p.id === 'brunch-spread');
   const [showScroll, setShowScroll] = useState(true);
+  const [particles, setParticles] = useState<React.ReactNode[]>([]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -47,6 +48,24 @@ const HeroSection = () => {
       }
     };
     window.addEventListener('scroll', handleScroll);
+
+    // Generate particles on client side to avoid hydration errors
+    const generatedParticles = Array.from({ length: 50 }).map((_, i) => (
+      <div
+        key={i}
+        className="absolute bg-white/10 rounded-full animate-pulse"
+        style={{
+          width: `${Math.random() * 3 + 1}px`,
+          height: `${Math.random() * 3 + 1}px`,
+          left: `${Math.random() * 100}%`,
+          top: `${Math.random() * 100}%`,
+          animation: `float ${Math.random() * 10 + 10}s ease-in-out infinite`,
+          animationDelay: `${Math.random() * -20}s`,
+        }}
+      />
+    ));
+    setParticles(generatedParticles);
+
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -67,20 +86,7 @@ const HeroSection = () => {
 
       {/* Particle Effect */}
       <div className="absolute inset-0 pointer-events-none">
-        {Array.from({ length: 50 }).map((_, i) => (
-          <div
-            key={i}
-            className="absolute bg-white/10 rounded-full animate-pulse"
-            style={{
-              width: `${Math.random() * 3 + 1}px`,
-              height: `${Math.random() * 3 + 1}px`,
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              animation: `float ${Math.random() * 10 + 10}s ease-in-out infinite`,
-              animationDelay: `${Math.random() * -20}s`,
-            }}
-          />
-        ))}
+        {particles}
       </div>
       <style jsx>{`
         @keyframes float {
