@@ -37,9 +37,10 @@ import { useCart } from '@/hooks/use-cart';
 const HeroSection = () => {
   const heroImage = PlaceHolderImages.find(p => p.id === 'brunch-spread');
   const [showScroll, setShowScroll] = useState(true);
-  const [particles, setParticles] = useState<React.ReactNode[]>([]);
+  const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
+    setIsClient(true);
     const handleScroll = () => {
       if (window.scrollY > 50) {
         setShowScroll(false);
@@ -49,25 +50,23 @@ const HeroSection = () => {
     };
     window.addEventListener('scroll', handleScroll);
 
-    // Generate particles on client side to avoid hydration errors
-    const generatedParticles = Array.from({ length: 50 }).map((_, i) => (
-      <div
-        key={i}
-        className="absolute bg-white/10 rounded-full animate-pulse"
-        style={{
-          width: `${Math.random() * 3 + 1}px`,
-          height: `${Math.random() * 3 + 1}px`,
-          left: `${Math.random() * 100}%`,
-          top: `${Math.random() * 100}%`,
-          animation: `float ${Math.random() * 10 + 10}s ease-in-out infinite`,
-          animationDelay: `${Math.random() * -20}s`,
-        }}
-      />
-    ));
-    setParticles(generatedParticles);
-
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  const particles = Array.from({ length: 50 }).map((_, i) => (
+    <div
+      key={i}
+      className="absolute bg-white/10 rounded-full animate-pulse"
+      style={{
+        width: `${Math.random() * 3 + 1}px`,
+        height: `${Math.random() * 3 + 1}px`,
+        left: `${Math.random() * 100}%`,
+        top: `${Math.random() * 100}%`,
+        animation: `float ${Math.random() * 10 + 10}s ease-in-out infinite`,
+        animationDelay: `${Math.random() * -20}s`,
+      }}
+    />
+  ));
 
 
   return (
@@ -85,9 +84,11 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-black/60" />
 
       {/* Particle Effect */}
-      <div className="absolute inset-0 pointer-events-none">
-        {particles}
-      </div>
+      {isClient && (
+          <div className="absolute inset-0 pointer-events-none">
+              {particles}
+          </div>
+      )}
       <style jsx>{`
         @keyframes float {
           0% { transform: translate(0, 0); }
@@ -119,7 +120,7 @@ const HeroSection = () => {
           Open Daily 8:00 AM – 3:00 PM
         </div>
       </div>
-       {showScroll && (
+       {isClient && showScroll && (
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 transition-opacity duration-500">
           <span className="text-xs">SCROLL</span>
           <ArrowDown className="animate-bounce h-5 w-5" />
