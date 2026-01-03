@@ -47,10 +47,8 @@ export default function Header({ onHoverChange }: HeaderProps) {
       >
         {/* Desktop Header */}
         <nav className="hidden md:flex items-center gap-2 p-2 rounded-xl glassmorphism text-white font-medium">
-          <Link href="/#home" passHref legacyBehavior>
-            <a className="p-2 mr-2">
-              <UtensilsCrossed className="h-6 w-6 text-secondary" />
-            </a>
+          <Link href="/#home" className="p-2 mr-2">
+            <UtensilsCrossed className="h-6 w-6 text-secondary" />
           </Link>
           {navLinks.map(link => <NavItem key={link.name} href={link.href}>{link.name}</NavItem>)}
 
@@ -62,11 +60,9 @@ export default function Header({ onHoverChange }: HeaderProps) {
               )}
             </Button>
             {user ? (
-               <Link href="/dashboard" passHref legacyBehavior>
-                <Button asChild variant="ghost" size="icon" className="glassmorphism hover:scale-105">
-                  <a><User/></a>
-                </Button>
-               </Link>
+               <Button asChild variant="ghost" size="icon" className="glassmorphism hover:scale-105">
+                <Link href="/dashboard"><User/></Link>
+               </Button>
             ) : (
                 <Button variant="ghost" size="icon" className="glassmorphism hover:scale-105" onClick={() => setIsAuthOpen(true)}>
                   <User />
@@ -100,11 +96,9 @@ export default function Header({ onHoverChange }: HeaderProps) {
                   ))}
                   <div className="mt-8">
                      {user ? (
-                        <Link href="/dashboard" passHref legacyBehavior>
-                          <Button asChild size="lg" onClick={() => setIsMobileMenuOpen(false)}>
-                            <a>My Account</a>
-                          </Button>
-                        </Link>
+                        <Button asChild size="lg" onClick={() => setIsMobileMenuOpen(false)}>
+                          <Link href="/dashboard">My Account</Link>
+                        </Button>
                       ) : (
                           <Button size="lg" onClick={() => { setIsMobileMenuOpen(false); setIsAuthOpen(true);}}>
                             Sign In
